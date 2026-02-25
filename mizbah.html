@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajaz Hussain | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0b0e14;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section with Animated Name */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), 
+                        url('https://i.ibb.co/CKy9yFgN/IMG-0809.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .animated-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 5rem;
+            color: #00d4ff;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            position: relative;
+            overflow: hidden;
+            border-right: 4px solid #00d4ff;
+            white-space: nowrap;
+            animation: typing 3.5s steps(30, end), blink-caret .75s step-end infinite;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #00d4ff }
+        }
+
+        /* Section Styling Inspired by investinmusk.com */
+        .section {
+            padding: 100px 10%;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .bci-section { background-color: #1a1c23; }
+        .msme-section { background-color: #0f172a; }
+        .cnc-section { background-color: #1e293b; }
+        .solar-section { background-color: #0f172a; }
+
+        .content-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .content-text { flex: 1; min-width: 300px; }
+        .content-image { flex: 1; min-width: 300px; text-align: center; }
+
+        .content-image img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .content-image img:hover { transform: scale(1.03); }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: #00d4ff;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        p { font-size: 1.1rem; line-height: 1.8; color: #cbd5e1; }
+
+        .tagline {
+            font-size: 1.5rem;
+            color: #38bdf8;
+            margin-top: 15px;
+            font-weight: 300;
+        }
+
+        ul { list-style: none; margin-top: 20px; }
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        ul li::before {
+            content: "☀️";
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            padding: 50px;
+            text-align: center;
+            background: #0b0e14;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .animated-name { font-size: 2.5rem; letter-spacing: 5px; }
+            .section { padding: 50px 5%; }
+            h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <div class="animated-name">AJAZ HUSSAIN</div>
+        <p class="tagline">Innovator | Researcher | Tech Visionary</p>
+    </div>
+
+    <div class="section bci-section">
+        <div class="content-wrapper">
+            <div class="content-text">
+                <h2>BCI Technology</h2>
+                <p>Pioneering technology enables direct communication between brain and external devices. Bridging the gap between human neural activity and artificial intelligence for a futuristic world.</p>
+            </div>
+            <div class="content-image">
+                <img src="https://i.ibb.co/B2mVLgdG/IMG-0805.png" alt="BCI Technology">
+            </div>
+        </div>
+    </div>
+
+    <div class="section msme-section">
+        <div class="content-wrapper" style="flex-direction: row-reverse;">
+            <div class="content-text">
+                <h2>MSME Design Program</h2>
+                <p>Actively participating in the Entrepreneurship Awareness Program on MSME Design Expertise Scheme. Driving innovation and industrial design excellence to empower the MSME sector.</p>
+            </div>
+            <div class="content-image">
+                <img src="https://i.ibb.co/Ng4YFT8X/IMG-0806.jpg" alt="MSME Program">
+            </div>
+        </div>
+    </div>
+
+    <div class="section cnc-section">
+        <div class="content-wrapper">
+            <div class="content-text">
+                <h2>Precision CNC Machining</h2>
+                <p>Showcasing a quick demo of a precision turning operation on our Fanuc CNC Turning Machine. Achieving tight tolerances through smooth roughing and finishing operations.</p>
+            </div>
+            <div class="content-image">
+                <img src="https://i.ibb.co/zTKCs1PP/IMG-0807.jpg" alt="CNC Machining">
+            </div>
+        </div>
+    </div>
+
+    <div class="section solar-section">
+        <div class="content-wrapper" style="flex-direction: row-reverse;">
+            <div class="content-text">
+                <h2>Solar Entrepreneurship</h2>
+                <p>Successfully Completed ESDP on Solar Entrepreneurship. Recognized by NIESBUD and MSME PPDC for practical exposure in key areas:</p>
+                <ul>
+                    <li>Fundamentals of business development</li>
+                    <li>Marketing and digital marketing concepts</li>
+                    <li>Basics of solar installation and system setup</li>
+                    <li>Exploring the solar entrepreneurship ecosystem</li>
+                </ul>
+            </div>
+            <div class="content-image">
+                <img src="https://i.ibb.co/5Wbj9cR3/IMG-0808.jpg" alt="Solar Certificate">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Ajaz Hussain. Inspired by Digital Innovation.</p>
+    </footer>
+
+</body>
+</html>
